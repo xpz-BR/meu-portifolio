@@ -158,7 +158,7 @@ export function Projects() {
                               href={project.liveUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              aria-label={`${project.title} live preview (placeholder)`}
+                              aria-label={`${project.title} ${project.status === 'Personal Project' ? 'live demo' : 'concept preview'}`}
                               className="inline-flex items-center gap-2 border border-white/15 bg-transparent px-4 py-2.5 font-mono text-xs tracking-wider text-[#8C8C93] uppercase transition-colors hover:border-white/35 hover:text-[#EAEAE6]"
                             >
                               <span>

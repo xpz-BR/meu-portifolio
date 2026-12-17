@@ -30,7 +30,7 @@ export const projects: ProjectItem[] = [
     visualType: 'block-rush',
     visualLabel: 'SYSTEM 01 // BOARD MECHANICS',
     githubUrl: 'https://github.com/xpz-BR/BLOCK-RUSH',
-    liveUrl: 'https://example.com/block-rush-demo',
+    liveUrl: 'https://block-rush-eight.vercel.app/',
   },
   {
     id: 'nexus',

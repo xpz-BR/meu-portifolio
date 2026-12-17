@@ -44,7 +44,9 @@ export function Contact() {
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <motion.a
-              href={`mailto:${siteConfig.contact.email}`}
+              href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(siteConfig.contact.email)}&su=${encodeURIComponent('Project Inquiry')}`}
+              target="_blank"
+              rel="noopener noreferrer"
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.98 }}
               transition={springTactile}
@@ -85,6 +87,15 @@ export function Contact() {
               >
                 <Github className="h-4 w-4" aria-hidden="true" />
                 <span>GitHub</span>
+                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+
+              <a
+                href={`mailto:${siteConfig.contact.email}`}
+                className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-[#8C8C93] uppercase transition-colors hover:text-[#EAEAE6]"
+              >
+                <Mail className="h-4 w-4" aria-hidden="true" />
+                <span>Mail app</span>
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
 

@@ -21,7 +21,7 @@ export const springTactile: Transition = {
 
 export const viewportConfig = {
   once: true,
-  amount: 0.16,
+  amount: 'some',
 } as const;
 
 export const fadeUpVariants: Variants = {
@@ -36,15 +36,13 @@ export const fadeUpVariants: Variants = {
 export const editorialMaskVariants: Variants = {
   hidden: {
     opacity: 0,
-    y: 28,
-    clipPath: 'inset(0 0 100% 0)',
+    y: 24,
   },
   visible: {
     opacity: 1,
     y: 0,
-    clipPath: 'inset(0 0 0% 0)',
     transition: {
-      duration: 0.75,
+      duration: 0.65,
       ease: EASE_EDITORIAL,
     },
   },

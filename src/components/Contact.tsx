@@ -88,16 +88,18 @@ export function Contact() {
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
 
-              <a
-                href={siteConfig.contact.linkedinUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-[#8C8C93] uppercase transition-colors hover:text-[#EAEAE6]"
-              >
-                <Linkedin className="h-4 w-4" aria-hidden="true" />
-                <span>LinkedIn</span>
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
+              {siteConfig.contact.showLinkedIn && (
+                <a
+                  href={siteConfig.contact.linkedinUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-[#8C8C93] uppercase transition-colors hover:text-[#EAEAE6]"
+                >
+                  <Linkedin className="h-4 w-4" aria-hidden="true" />
+                  <span>LinkedIn</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              )}
             </div>
 
             <span className="font-mono text-xs tracking-wider text-[#8C8C93]">

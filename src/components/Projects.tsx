@@ -147,7 +147,7 @@ export function Projects() {
                               href={project.githubUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              aria-label={`${project.title} GitHub repository (placeholder)`}
+                              aria-label={`${project.title} GitHub repository`}
                               className="inline-flex items-center gap-2 border border-white/15 bg-[#0C0C0E] px-4 py-2.5 font-mono text-xs tracking-wider text-[#EAEAE6] uppercase transition-colors hover:border-[#FF4D2E] hover:text-[#FF4D2E]"
                             >
                               <Github className="h-3.5 w-3.5" aria-hidden="true" />

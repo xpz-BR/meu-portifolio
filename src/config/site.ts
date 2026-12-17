@@ -11,6 +11,7 @@ export interface SkillGroup {
 }
 
 export const siteConfig = {
+  ownerName: 'Vitor Augusto',
   brand: 'XPZ',
   companyName: 'XPZ COMPANY',
   role: 'INDEPENDENT SOFTWARE STUDIO',
@@ -19,11 +20,12 @@ export const siteConfig = {
     status: 'Available for opportunities',
     available: true,
   },
-  // Replace with your real contact details before deploying
   contact: {
-    email: 'contact@xpzcompany.example',
-    githubUrl: 'https://github.com/YOUR_GITHUB_USERNAME',
-    linkedinUrl: 'https://linkedin.com/in/YOUR_LINKEDIN_USERNAME',
+    email: 'vitor.santos041008@gmail.com',
+    githubUrl: 'https://github.com/xpz-BR',
+    linkedinUrl:
+      'https://www.linkedin.com/in/vitor-augusto-de-fran%C3%A7a-souza-santos-177443398/',
+    showLinkedIn: false,
   },
   navigation: [
     { label: 'Home', href: '#home' },
@@ -53,7 +55,7 @@ export const siteConfig = {
       'I enjoy understanding how systems work, building things from scratch, and turning ideas into functional products.',
     ],
     facts: [
-      { label: 'STUDIO / ALIAS', value: 'XPZ Company (XPZ)' },
+      { label: 'DEVELOPER', value: 'Vitor Augusto (XPZ)' },
       { label: 'BASE', value: 'Brazil — Remote Worldwide' },
       { label: 'DISCIPLINE', value: 'Web, Python & Automation' },
       { label: 'STATUS', value: 'Open for select projects' },

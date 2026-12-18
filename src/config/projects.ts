@@ -43,8 +43,8 @@ export const projects: ProjectItem[] = [
     status: 'Concept / In Development',
     visualType: 'nexus',
     visualLabel: 'CONCEPT 02 // DATA ARCHITECTURE',
-    githubUrl: 'https://github.com/YOUR_GITHUB_USERNAME/nexus',
-    liveUrl: 'https://example.com/nexus-concept',
+    githubUrl: 'https://github.com/xpz-BR/nexus-bi',
+    liveUrl: 'https://nexus-xpz.vercel.app/',
   },
   {
     id: 'flowforge',
